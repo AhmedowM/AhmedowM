@@ -34,7 +34,7 @@ I started programming at **21st School** in Dashoguz, competing in **national C+
 
 ### Connect
 
-- **Portfolio:** `https://ahmedowm.github.io` *(coming soon)*
+- **Portfolio:** [ahmedowm.github.io](https://ahmedowm.github.io)
 - **Email:** [mahmedow28@gmail.com](mailto:mahmedow28@gmail.com)
 - **Instagram:** [@ahmedowm_08](https://instagram.com/ahmedowm_08)
 <!-- - **LinkedIn:** [Muhammadjan Ahmedov](https://linkedin.com/in/YOUR_LINKEDIN_HANDLE) -->
