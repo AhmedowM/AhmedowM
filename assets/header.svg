@@ -1,0 +1,38 @@
+<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Muhammadjan Ahmedov — Software Engineering Undergraduate, Systems and CLI Tooling">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="amberFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E59A3C" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#E59A3C" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#E59A3C" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cornerGlow" cx="0.88" cy="0.18" r="0.45">
+      <stop offset="0%" stop-color="#E59A3C" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0A0B0D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="280" rx="12" fill="#0A0B0D"/>
+  <rect width="1200" height="280" rx="12" fill="url(#grid)"/>
+  <rect width="1200" height="280" rx="12" fill="url(#cornerGlow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="11.5" stroke="#FFFFFF" stroke-opacity="0.1"/>
+
+  <!-- Top Metadata Row -->
+  <circle cx="56" cy="52" r="4.5" fill="#E59A3C"/>
+  <text x="72" y="56" fill="#9CA3AF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.4">AHMEDOWM // SYS.PROFILE</text>
+  <text x="1144" y="56" text-anchor="end" fill="#6B7280" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1">38.4237 N, 27.1428 E · IZMIR</text>
+
+  <!-- Primary Lockup -->
+  <text x="54" y="138" fill="#F2F0EB" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="52" font-weight="700" letter-spacing="-1.4">Muhammadjan Ahmedov</text>
+  <text x="56" y="180" fill="#9CA3AF" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="400">Software Engineering Undergraduate · Yaşar University · Systems &amp; CLI Tooling</text>
+
+  <!-- Amber Rule -->
+  <rect x="56" y="206" width="560" height="2" fill="url(#amberFade)"/>
+
+  <!-- Bottom Status Strip -->
+  <text x="56" y="238" fill="#E59A3C" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">C  ·  C++23  ·  LINUX &amp; GIT  ·  RUST (EXPLORING)  ·  CLI TOOLING</text>
+  <text x="1144" y="238" text-anchor="end" fill="#9CA3AF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">STATUS: OPEN TO INTERNSHIPS</text>
+</svg>
